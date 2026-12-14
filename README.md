@@ -62,23 +62,32 @@
 
 # 🚀 Featured Projects
 
-- [**Model Arena AI**](https://github.com/Ali-Husnain-AI-ML/Model-Arena-AI)
-- [**AERIS-X-AI**](https://github.com/Ali-Husnain-AI-ML/AERIS-X-AI)
-- [**Awaaz360-AI**](https://github.com/Ali-Husnain-AI-ML/Awaaz360-AI)
+- [**Model Arena AI**](https://github.com/alitechworks/Model-Arena-AI)
+- [**AERIS-X-AI**](https://github.com/alitechworks/AERIS-X-AI)
+- [**Awaaz360-AI**](https://github.com/alitechworks/Awaaz360-AI)
 
 ---
 
 # 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ali-Husnain-AI-ML&theme=blue-green&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=Ali-Husnain-AI-ML&theme=blue-green&hide_border=false)<br/>
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ali-Husnain-AI-ML&theme=blue-green&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=alitechworks&show_icons=true&theme=radical&count_private=true&include_all_commits=true" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=alitechworks&layout=compact&theme=radical&langs_count=8" alt="Top Languages" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=alitechworks&theme=radical&hide_border=false" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alitechworks&theme=radical" alt="Profile Details" />
+</p>
 
 ---
 
 # 👀 Profile Visitors
 
-[![Visitors](https://visitcount.itsvg.in/api?id=Ali-Husnain-AI-ML&icon=0&color=0)](https://visitcount.itsvg.in)
+[![Visitors](https://visitcount.itsvg.in/api?id=alitechworks&icon=0&color=0)](https://visitcount.itsvg.in)
 
 ---
 
